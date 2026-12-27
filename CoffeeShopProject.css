@@ -1,0 +1,102 @@
+body{
+    background-color: #f4f6f9;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+header{
+    text-align: center;
+    font-weight: bold;
+}
+
+.Super-Home{
+    width: 700px;
+    margin: auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: 0.3s;
+    border-width: 4px;
+    border-style: solid;
+    border-color: blue;
+    text-align: center;
+}
+
+.Hero-Card{
+    padding: 15px;
+    width: 250px;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 12px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.Hero-Card:hover{
+    transform: translateY(-8px) scale(1.02);
+}
+
+.Hero-Menu{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+}
+
+span{
+    font-weight: bold;
+    color: blue;
+}
+
+button{
+    border-radius: 15px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #1A0202;
+}
+
+h2{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+    color: #3F1111;
+}
+
+h3{
+    color: crimson;
+}
+
+blockquote{
+    text-shadow: 2px 2px 2px;
+    font-size: larger;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.hr-center{
+    width: 350px;
+    margin: auto;
+}
+
+.LEFT1{
+    width: 85px;
+    margin: 0px;
+}
+
+.LEFT2{
+    width: 80px;
+    margin: 0px;
+}
+
+.LEFT3{
+    width: 140px;
+    margin: 0px;
+}
+
+a{
+    color: red;
+}
